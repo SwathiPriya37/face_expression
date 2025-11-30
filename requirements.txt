@@ -1,0 +1,17 @@
+torch>=1.13.0
+torchvision
+facenet-pytorch
+ultralytics
+opencv-python
+Pillow
+numpy
+tqdm
+scikit-learn
+pyyaml
+matplotlib
+seaborn
+flask
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+requests

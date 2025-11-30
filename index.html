@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Facial Expression Demo — Upload</title>
+    <style>
+      body{font-family:Arial,Helvetica,sans-serif;background:#f3f4f6;color:#111}
+      .wrap{max-width:720px;margin:36px auto;padding:18px;background:#fff;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+      input[type=file]{display:block;margin-bottom:10px}
+      .preview img{max-width:100%}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Facial Expression Detection</h1>
+      <p>Choose an image and upload to the demo server (Flask or FastAPI) running locally.</p>
+      <form id="uploadForm" action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required />
+        <label><input type="checkbox" name="use_gemini"> Use Gemini (if configured)</label>
+        <button type="submit">Upload & Predict</button>
+      </form>
+
+      <div class="preview" id="preview"></div>
+      <script>
+        const form = document.getElementById('uploadForm');
+        form.addEventListener('submit', (e)=>{
+          // let default behavior submit to /upload
+        });
+      </script>
+    </div>
+  </body>
+</html>
